@@ -1,0 +1,19 @@
+
+{
+  "name": "project-qa-cypress",
+  "version": "1.0.0",
+  "description": "Cypress test suite for Project-QA",
+  "type": "module",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:addToCart": "cypress run --spec 'cypress/e2e/cart-test.spec.cy.js'",
+    "test:form": "cypress run --spec 'cypress/e2e/formTest.spec.cy.js'",
+    "test:language": "cypress run --spec 'cypress/e2e/languageTest.spec.cy.js'",
+    "test:all": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "xlsx": "^0.18.5"
+  }
+}
